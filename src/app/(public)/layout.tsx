@@ -1,0 +1,11 @@
+// src/app/(public)/layout.tsx  ← arquivo novo
+import Navbar from '@/components/shared/Navbar'
+
+export default function PublicLayout({ children }: { children: React.ReactNode }) {
+    return (
+        <>
+            <Navbar />
+            {children}
+        </>
+    )
+}
